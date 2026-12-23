@@ -1,0 +1,17 @@
+{
+  "name": "sky-rumble-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sky Rumble 온라인 멀티플레이 서버",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node build.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
